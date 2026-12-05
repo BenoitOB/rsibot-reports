@@ -1,16 +1,16 @@
 ```
 ==============================================================================
-WEEKLY REVIEW — 2026-11-28 11:00 UTC
+WEEKLY REVIEW — 2026-12-05 11:00 UTC
 baseline: 2026-10-19 rev no-git | 701 sim trades / 5.46y | exp +0.133R sd 0.78
 scoring trades opened on/after 2026-09-19 21:40 UTC (the rules this baseline describes)
 ==============================================================================
 
 A. EXECUTION INTEGRITY  — bugs; one occurrence is enough to act
   [OK  ] stop exits worse than -1.35R: 0
-  [OK  ] days since last entry: 2.7 (expected 1.0 at 2.47/wk, P(zero)=0.385) — within normal quiet
+  [WARN] days since last entry: 9.7 (expected 3.4 at 2.47/wk, P(zero)=0.033) — past normal quiet — worth watching
   [OK  ] would-be halts (7d): none — no safety limit came close to firing
   [OK  ] broker close/order rejections (7d): 0
-  [OK  ] failed poll cycles in TRADEABLE hours (7d): 1  [auth-401: 11]  ~0.05% of polls  (+5 while the market was shut — ignored)
+  [OK  ] failed poll cycles in TRADEABLE hours (7d): 1  [auth-401: 5]  ~0.05% of polls
   [OK  ] live account: 101-001-39369941-001 = "Primary" in the OANDA UI | last broker FILL 2026-11-27 18:02:16 UTC (112 lifetime)
   [OK  ] journal rows open but closed at broker: 0
   [OK  ] known bug artefacts excluded from scoring: #75
