@@ -322,3 +322,4 @@
 - **2026-12-19 21:30 UTC** — Trading bot blocked — rsi_reversion blocked 340 min — heartbeat 359 min old — the loop claims to be running but is not polling
 - **2026-12-19 21:40 UTC** — Trading bot: panel unreachable — control panel unreachable at http://127.0.0.1:8080/api/status (timed out)
 - **2026-12-19 21:50 UTC** — Trading bot blocked — rsi_reversion blocked 360 min — heartbeat 378 min old — the loop claims to be running but is not polling
+- **2026-12-19 22:00 UTC** — Trading bot blocked — rsi_reversion blocked 370 min — heartbeat 389 min old — the loop claims to be running but is not polling
