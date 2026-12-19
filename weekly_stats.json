@@ -1,24 +1,24 @@
 {
-  "generated_utc": "2026-12-12 11:00 UTC",
+  "generated_utc": "2026-12-19 11:00 UTC",
   "vol_gate": {
-    "logged": 129,
-    "resolvable": 124,
+    "logged": 140,
+    "resolvable": 129,
     "needed_n": 139,
     "mde_R": 0.15,
     "by_reason": {
       "counter_trend": {
-        "n": 109,
-        "exp": -0.1101,
+        "n": 114,
+        "exp": -0.0997,
         "ci95": [
-          -0.245,
-          0.024
+          -0.229,
+          0.029
         ],
-        "pf": 0.69,
-        "win_pct": 51.4,
-        "total_R": -12.01,
-        "per_week": 7.0,
-        "weeks_to_power": 4.3,
-        "verdict": "ACCUMULATING \u2014 109/139 needed to resolve 0.15R; this number carries no decision yet"
+        "pf": 0.7,
+        "win_pct": 53.5,
+        "total_R": -11.37,
+        "per_week": 6.9,
+        "weeks_to_power": 3.6,
+        "verdict": "ACCUMULATING \u2014 114/139 needed to resolve 0.15R; this number carries no decision yet"
       },
       "vol_gate_high_not_expanding": {
         "n": 13,
@@ -31,7 +31,7 @@
         "win_pct": 23.1,
         "total_R": -4.38,
         "per_week": 0.8,
-        "weeks_to_power": 151.3,
+        "weeks_to_power": 161.0,
         "verdict": "ACCUMULATING \u2014 13/139 needed to resolve 0.15R; this number carries no decision yet"
       },
       "rsi_too_deep": {
@@ -42,75 +42,75 @@
         "win_pct": 0.0,
         "total_R": -1.43,
         "per_week": 0.1,
-        "weeks_to_power": 1069.1,
+        "weeks_to_power": 1137.6,
         "verdict": "ACCUMULATING \u2014 2/139 needed to resolve 0.15R; this number carries no decision yet"
       }
     },
-    "n": 124,
-    "exp": -0.1437,
-    "pf": 0.62,
-    "win_pct": 47.6,
-    "expectancy_R": -0.1437,
+    "n": 129,
+    "exp": -0.1332,
+    "pf": 0.63,
+    "win_pct": 49.6,
+    "expectancy_R": -0.1332,
     "pooled": {
-      "n": 124,
-      "exp": -0.1437,
+      "n": 129,
+      "exp": -0.1332,
       "ci95": [
-        -0.271,
-        -0.016
+        -0.256,
+        -0.01
       ],
-      "pf": 0.62,
-      "win_pct": 47.6,
-      "total_R": -17.82,
+      "pf": 0.63,
+      "win_pct": 49.6,
+      "total_R": -17.18,
       "verdict": "pooled across ALL filters \u2014 not a verdict on any one of them; read by_reason"
     }
   },
   "api_errors": {
-    "failed_poll_cycles_7d": 2,
-    "prior_7d": 1,
-    "trend": "rising",
+    "failed_poll_cycles_7d": 0,
+    "prior_7d": 2,
+    "trend": "falling",
     "by_type": {
       "auth_401": 0,
       "network": 0,
-      "other": 2
+      "other": 0
     },
-    "pct_of_polls": 0.1,
-    "note": "occasional transient failures - monitor"
+    "pct_of_polls": 0.0,
+    "note": "clean"
   },
   "week": {
-    "from": "2026-12-05",
-    "to": "2026-12-12"
+    "from": "2026-12-12",
+    "to": "2026-12-19"
   },
   "account": {
-    "balance": 12000.53,
-    "nav": 12000.53,
+    "balance": 12539.26,
+    "nav": 12539.26,
     "open_positions": [],
     "unrealized_pl": 0.0
   },
   "week_pl": {
-    "usd": 1228.37,
-    "pct": 11.4,
-    "start_balance": 10772.16,
+    "usd": 538.73,
+    "pct": 4.49,
+    "start_balance": 12000.53,
     "balance_adjusted_at": null
   },
   "uptime_7d_pct": 100.0,
-  "last_heartbeat_min_ago": 2.0,
+  "last_heartbeat_min_ago": 5.0,
   "per_account": {
     "101-001-39369941-001": {
       "strategies": [
         "rsi_reversion"
       ],
       "is_main": true,
-      "balance": 12000.53,
-      "nav": 12000.53,
+      "balance": 12539.26,
+      "nav": 12539.26,
       "unrealized_pl": 0.0,
       "open_positions": [],
       "week_pl": {
-        "usd": 1228.37,
-        "pct": 11.4,
-        "start_balance": 10772.16
+        "usd": 538.73,
+        "pct": 4.49,
+        "start_balance": 12000.53
       },
       "balance_adjusted_at": null,
-      "snapshots": 47259,
+      "snapshots": 49264,
       "shared": false
     },
     "101-001-39369941-003": {
@@ -185,12 +185,12 @@
       "note": "positive slippage = ADVERSE (worse than the signal assumed); this is what the backtest could not model"
     },
     "all": {
-      "n": 39,
-      "n_closed": 39,
-      "avg_entry_slippage": 0.00426,
-      "avg_spread_pips_at_entry": 2.08205,
+      "n": 41,
+      "n_closed": 41,
+      "avg_entry_slippage": 0.00274,
+      "avg_spread_pips_at_entry": 2.04878,
       "avg_gap_atr": 0.86986,
-      "avg_delay_min": 15.75986,
+      "avg_delay_min": 15.9615,
       "n_stopped_out": 8,
       "avg_stop_slippage": 0.00047,
       "by_exit_reason": {
@@ -240,40 +240,42 @@
       "strategy": "rsi_reversion, weekend_gap"
     },
     "GBP_JPY": {
-      "trades": 1,
-      "wins": 1,
+      "trades": 0,
+      "wins": 0,
       "losses": 0,
-      "win_pct": 100.0,
-      "pf": 99.9,
-      "sum_pnl_journal": 361.27,
+      "win_pct": null,
+      "pf": null,
+      "sum_pnl_journal": 0,
       "strategies": [
         "rsi_reversion"
       ],
       "strategy": "rsi_reversion"
     },
     "GBP_USD": {
-      "trades": 1,
-      "wins": 1,
+      "trades": 0,
+      "wins": 0,
       "losses": 0,
-      "win_pct": 100.0,
-      "pf": 99.9,
-      "sum_pnl_journal": 404.67,
+      "win_pct": null,
+      "pf": null,
+      "sum_pnl_journal": 0,
       "strategies": [
-        "rsi_reversion"
+        "rsi_reversion",
+        "weekend_gap"
       ],
-      "strategy": "rsi_reversion"
+      "strategy": "rsi_reversion, weekend_gap"
     },
     "NZD_USD": {
-      "trades": 1,
-      "wins": 1,
+      "trades": 0,
+      "wins": 0,
       "losses": 0,
-      "win_pct": 100.0,
-      "pf": 99.9,
-      "sum_pnl_journal": 462.43,
+      "win_pct": null,
+      "pf": null,
+      "sum_pnl_journal": 0,
       "strategies": [
-        "rsi_reversion"
+        "rsi_reversion",
+        "weekend_gap"
       ],
-      "strategy": "rsi_reversion"
+      "strategy": "rsi_reversion, weekend_gap"
     },
     "USD_CAD": {
       "trades": 0,
@@ -289,12 +291,12 @@
       "strategy": "rsi_reversion, weekend_gap"
     },
     "USD_JPY": {
-      "trades": 0,
-      "wins": 0,
+      "trades": 2,
+      "wins": 2,
       "losses": 0,
-      "win_pct": null,
-      "pf": null,
-      "sum_pnl_journal": 0,
+      "win_pct": 100.0,
+      "pf": 99.9,
+      "sum_pnl_journal": 538.73,
       "strategies": [
         "rsi_reversion"
       ],
@@ -303,12 +305,12 @@
   },
   "per_strategy_week": {
     "rsi_reversion": {
-      "trades": 3,
-      "wins": 3,
+      "trades": 2,
+      "wins": 2,
       "losses": 0,
       "win_pct": 100.0,
       "pf": 99.9,
-      "sum_pnl_journal": 1228.37,
+      "sum_pnl_journal": 538.73,
       "running": true,
       "pairs_active": [
         "AUD_USD",

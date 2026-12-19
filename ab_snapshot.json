@@ -1,21 +1,21 @@
 {
- "ts": "2026-12-12T11:00:16Z",
+ "ts": "2026-12-19T11:00:31Z",
  "experiment_start_utc": "2026-09-13T18:25:43.291653+00:00",
  "registered_utc": "2026-09-19T21:11:23.850619+00:00",
  "control": {
   "account_id": "101-001-39369941-001",
-  "nav": 12000.53,
-  "balance": 12000.53,
+  "nav": 12539.26,
+  "balance": 12539.26,
   "unrealized": 0.0,
   "open": 0,
-  "ab_trades": 26,
-  "drawdown_pct": 1.87,
+  "ab_trades": 28,
+  "drawdown_pct": 0.05,
   "would_block": {},
-  "ab_closed": 26,
-  "ab_total_R": 11.304,
+  "ab_closed": 28,
+  "ab_total_R": 13.549,
   "ab_incremental": 0,
   "ab_incremental_R": 0,
-  "peak_nav": 12229.83
+  "peak_nav": 12545.81
  },
  "candidate": {
   "account_id": "101-001-39369941-003",

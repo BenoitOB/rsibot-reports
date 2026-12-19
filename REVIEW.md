@@ -1,29 +1,29 @@
 ```
 ==============================================================================
-WEEKLY REVIEW — 2026-12-12 11:00 UTC
+WEEKLY REVIEW — 2026-12-19 11:00 UTC
 baseline: 2026-10-19 rev no-git | 701 sim trades / 5.46y | exp +0.133R sd 0.78
 scoring trades opened on/after 2026-09-19 21:40 UTC (the rules this baseline describes)
 ==============================================================================
 
 A. EXECUTION INTEGRITY  — bugs; one occurrence is enough to act
   [OK  ] stop exits worse than -1.35R: 0
-  [OK  ] days since last entry: 2.9 (expected 1.0 at 2.47/wk, P(zero)=0.363) — within normal quiet
+  [OK  ] days since last entry: 1.2 (expected 0.4 at 2.47/wk, P(zero)=0.659) — within normal quiet
   [OK  ] would-be halts (7d): none — no safety limit came close to firing
   [OK  ] broker close/order rejections (7d): 0
-  [OK  ] failed poll cycles in TRADEABLE hours (7d): 0  [auth-401: 1]  ~0.00% of polls  (+1 while the market was shut — ignored)
-  [OK  ] live account: 101-001-39369941-001 = "Primary" in the OANDA UI | last broker FILL 2026-12-11 14:00:01 UTC (118 lifetime)
+  [OK  ] failed poll cycles in TRADEABLE hours (7d): 0  [auth-401: 1]  ~0.00% of polls
+  [OK  ] live account: 101-001-39369941-001 = "Primary" in the OANDA UI | last broker FILL 2026-12-18 21:02:33 UTC (122 lifetime)
   [OK  ] journal rows open but closed at broker: 0
   [OK  ] known bug artefacts excluded from scoring: #75
-  [WARN] exit mix live vs expected: stop 6%/14%  time 89%/39%  target 6%/1%
+  [WARN] exit mix live vs expected: stop 5%/14%  time 90%/39%  target 5%/1%
 
 B. EDGE TRACKING  — observe; act ONLY on a band breach
-  closed under current rules: n=18  sumR=+10.76  mean=+0.598R
+  closed under current rules: n=20  sumR=+13.00  mean=+0.650R
   expected +0.133R, 95% band at n~20: [-0.210, +0.476]  (cum [-4.2, +9.5]R)
   [OK  ] above the band — pleasant, still not proof
-  progress to significance: 18/133 trades (~0.9 more years at 2.47/wk)
+  progress to significance: 20/133 trades (~0.9 more years at 2.47/wk)
 
   kill switch: trailing 50 closed trades sum < -5.0R -> take the strategy off risk
-  [warm-up] 18/50 trades under current rules — not armed yet (~3.0 months to arm)
+  [warm-up] 20/50 trades under current rules — not armed yet (~2.8 months to arm)
   interim backstop remains the account drawdown halt (note: enforce_halts is False on this practice account)
 
 C. PAIR WATCH  — informational ONLY. Do not prune on these numbers.
@@ -31,7 +31,7 @@ C. PAIR WATCH  — informational ONLY. Do not prune on these numbers.
   USD_CAD        2   +0.129  +0.012  4/6   inconsistent across years
   GBP_JPY        2   +0.375  +0.038  4/6   inconsistent across years
   GBP_USD        3   +1.549  +0.075  3/5   inconsistent across years
-  USD_JPY        3   +0.160  +0.176  6/6   
+  USD_JPY        5   +0.545  +0.176  6/6   
   NZD_USD        6   +0.226  +0.194  4/6   inconsistent across years
   AUD_USD        2   +1.633  +0.211  4/6   inconsistent across years
   EUR_USD        0        -  +0.224  6/6   
