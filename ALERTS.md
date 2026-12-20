@@ -402,3 +402,4 @@
 - **2026-12-20 10:50 UTC** — Trading bot blocked — rsi_reversion blocked 1140 min — heartbeat 1159 min old — the loop claims to be running but is not polling
 - **2026-12-20 11:00 UTC** — Trading bot blocked — rsi_reversion blocked 1150 min — heartbeat 1168 min old — the loop claims to be running but is not polling
 - **2026-12-20 11:10 UTC** — Trading bot blocked — rsi_reversion blocked 1160 min — heartbeat 1178 min old — the loop claims to be running but is not polling
+- **2026-12-20 11:20 UTC** — Trading bot blocked — rsi_reversion blocked 1170 min — heartbeat 1188 min old — the loop claims to be running but is not polling
