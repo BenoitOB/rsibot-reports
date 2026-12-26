@@ -1,18 +1,20 @@
 ```
+OANDA 401 on attempt 1/2 — retrying once in 0.5s (the practice gateway emits spurious 401s)
+Could not list open trades for 101-001-39369941-001 ({"errorMessage":"Insufficient authorization to perform request."}) — returning UNKNOWN; callers must skip this cycle, not settle
 ==============================================================================
-WEEKLY REVIEW — 2026-12-19 11:00 UTC
+WEEKLY REVIEW — 2026-12-26 11:00 UTC
 baseline: 2026-10-19 rev no-git | 701 sim trades / 5.46y | exp +0.133R sd 0.78
 scoring trades opened on/after 2026-09-19 21:40 UTC (the rules this baseline describes)
 ==============================================================================
 
 A. EXECUTION INTEGRITY  — bugs; one occurrence is enough to act
   [OK  ] stop exits worse than -1.35R: 0
-  [OK  ] days since last entry: 1.2 (expected 0.4 at 2.47/wk, P(zero)=0.659) — within normal quiet
+  [OK  ] days since last entry: 8.2 (expected 2.9 at 2.47/wk, P(zero)=0.056) — within normal quiet
   [OK  ] would-be halts (7d): none — no safety limit came close to firing
   [OK  ] broker close/order rejections (7d): 0
-  [OK  ] failed poll cycles in TRADEABLE hours (7d): 0  [auth-401: 1]  ~0.00% of polls
-  [OK  ] live account: 101-001-39369941-001 = "Primary" in the OANDA UI | last broker FILL 2026-12-18 21:02:33 UTC (122 lifetime)
-  [OK  ] journal rows open but closed at broker: 0
+  [WARN] failed poll cycles in TRADEABLE hours (7d): 1336  [auth-401: 5152]  ~66.27% of polls  (+612 while the market was shut — ignored)
+  [WARN] could not identify the live account ({"errorMessage":"Insufficient authorization to per) — verify before trusting this report
+  [WARN] broker tie-out unavailable (open trades unreadable for 101-001-39369941-001)
   [OK  ] known bug artefacts excluded from scoring: #75
   [WARN] exit mix live vs expected: stop 5%/14%  time 90%/39%  target 5%/1%
 
